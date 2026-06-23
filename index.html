@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fikih Kepemimpinan Islam - E-Book Interaktif</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #1a1a1a;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            overflow: hidden;
+        }
+        header {
+            background: linear-gradient(135deg, #111 0%, #2c2214 100%);
+            border-bottom: 2px solid #d4af37;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 100;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+        }
+        .logo {
+            color: #d4af37;
+            font-size: 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        nav {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .nav-btn, .dropbtn {
+            background-color: #332615;
+            color: #d4af37;
+            padding: 10px 15px;
+            font-size: 13px;
+            border: 1px solid #d4af37;
+            cursor: pointer;
+            border-radius: 4px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        .nav-btn:hover, .dropbtn:hover {
+            background-color: #d4af37;
+            color: #111;
+        }
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            left: 0;
+            background-color: #222;
+            min-width: 340px;
+            box-shadow: 0px 8px 24px rgba(0,0,0,0.7);
+            border: 1px solid #d4af37;
+            border-radius: 4px;
+            z-index: 1000;
+            max-height: 400px;
+            overflow-y: auto;
+        }
+        /* Menyelaraskan dropdown bab terakhir agar tidak keluar layar kanan */
+        .dropdown.align-right .dropdown-content {
+            left: auto;
+            right: 0;
+        }
+        .dropdown-content a {
+            color: #f1f1f1;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            font-size: 13px;
+            border-bottom: 1px solid #333;
+            transition: background 0.2s ease;
+            line-height: 1.5;
+        }
+        .dropdown-content a:hover {
+            background-color: #332615;
+            color: #d4af37;
+            padding-left: 20px;
+        }
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        .container {
+            flex: 1;
+            width: 100%;
+            height: 100%;
+            background-color: #f9f9f9;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Fikih Kepemimpinan Islam</div>
+        <nav>
+            <button class="nav-btn" onclick="document.getElementById('contentFrame').src='homepage.html'">Utama</button>
+            <button class="nav-btn" onclick="document.getElementById('contentFrame').src='kata_pengantar.html'">Pengantar</button>
+            
+            <div class="dropdown">
+                <button class="dropbtn">BAB I ▾</button>
+                <div class="dropdown-content">
+                    <a href="bab1_a.html" target="contentFrame">a. Musyawarah Nabi dalam Pengambilan Keputusan Publik</a>
+                    <a href="bab1_b.html" target="contentFrame">b. Batas Ketaatan kepada Pemimpin dalam Perspektif Syariat</a>
+                    <a href="bab1_c.html" target="contentFrame">c. Tanggung Jawab Kepemimpinan dan Prinsip Akuntabilitas</a>
+                    <a href="bab1_d.html" target="contentFrame">d. Kriteria Pemimpin Ideal dan Etika Ketaatan Politik</a>
+                    <a href="bab1_e.html" target="contentFrame">e. Kepemimpinan yang Lembut Berorientasi Kemaslahatan</a>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <button class="dropbtn">BAB II ▾</button>
+                <div class="dropdown-content">
+                    <a href="bab2_a.html" target="contentFrame">a. Nasihat sebagai Pilar Etika Kepemimpinan dan Pemerintahan</a>
+                    <a href="bab2_b.html" target="contentFrame">b. Keberanian Moral Mengkritik Penguasa Zalim</a>
+                    <a href="bab2_c.html" target="contentFrame">c. Larangan Pengkhianatan Amanah dalam Kepemimpinan</a>
+                    <a href="bab2_d.html" target="contentFrame">d. Kewajiban Pemimpin Bersungguh-sungguh Melayani Rakyat</a>
+                    <a href="bab2_e.html" target="contentFrame">e. Larangan Ambisi Jabatan dalam Rekrutmen Kepemimpinan</a>
+                </div>
+            </div>
+
+            <div class="dropdown align-right">
+                <button class="dropbtn">BAB III ▾</button>
+                <div class="dropdown-content">
+                    <a href="bab3_a.html" target="contentFrame">a. Prinsip Kebersamaan (al-Jamā'ah) Tata Kelola Umat</a>
+                    <a href="bab3_b.html" target="contentFrame">b. Kesabaran Politik dan Larangan Memecah Persatuan</a>
+                    <a href="bab3_c.html" target="contentFrame">c. Bahaya Penyerahan Jabatan kepada yang Tidak Kompeten</a>
+                    <a href="bab3_d.html" target="contentFrame">d. Otoritas Kolektif dan Konsensus Umat dalam Islam</a>
+                    <a href="bab3_e.html" target="contentFrame">e. Sikap terhadap Pemimpin Zalim tanpa Pemberontakan</a>
+                </div>
+            </div>
+
+            <button class="nav-btn" onclick="document.getElementById('contentFrame').src='daftar_pustaka.html'">Pustaka</button>
+            <button class="nav-btn" onclick="document.getElementById('contentFrame').src='tentang_editor.html'">Editor</button>
+        </nav>
+    </header>
+
+    <div class="container">
+        <iframe src="kata_pengantar.html" name="contentFrame" id="contentFrame"></iframe>
+    </div>
+
+</body>
+</html>
